@@ -1,0 +1,63 @@
+{
+  "calibration": "2011\u20132025 unit-weight NB, immediate-care history",
+  "fixed_inputs": {
+    "population": 50515666,
+    "diagnosed_0": 6235.0,
+    "tb_active_0": 73000.0,
+    "joint_active_0": 60.0,
+    "art_initial_fraction": 0.722,
+    "advanced_initial_fraction": 0.0,
+    "joint_initial_treated_fraction": null,
+    "diagnosis": 0.14367816091954022,
+    "advance": 0.1111111111111111,
+    "hiv_death": 0.01712870027134981,
+    "art_relative_pressure": 0.0,
+    "relative_tb_risk": 12.0,
+    "tb_start": 11.507818531796364,
+    "tb_end": 1.985054347826087,
+    "joint_tb_start": 11.507818531796364,
+    "joint_tb_end": 1.985054347826087,
+    "tb_death_fraction": 0.058,
+    "joint_death_fraction": 0.15,
+    "tb_failure_fraction": 0.004119464469618949,
+    "joint_failure_fraction": 0.04,
+    "protection_efficacy": 0.81,
+    "protection_waning": 0.2,
+    "art_tb_risk_reduction": 0.65,
+    "art_tb_delayed": false,
+    "art_tb_start_delay_days": null,
+    "art_tb_reference_multiplier": 12.0,
+    "recovered_tb_0": 1600000
+  },
+  "pathways": "Immediate combined care or a prospective 22-day mean delay, with zero added preventive enrollment.",
+  "range": "Independent uniforms from 90% to 110% of each fitted mean parameter, all inside calibration bounds. No refits or data filtering.",
+  "history": "Propagate changed coefficients and initial stocks from 2011, then pair all pathways on the resulting 2025 state. The from_2026 beta profile alone holds the fitted end-2025 state fixed.",
+  "estimates": {
+    "beta_T": 11.777792642115095,
+    "initial_untreated_tb_fraction": 0.0469862252444767,
+    "hiv_beta_0": 0.21474668108055367,
+    "hiv_pressure_decay": 0.06710866092361775,
+    "undiagnosed_hiv_0": 5484.3616877911245
+  },
+  "central": {
+    "tb_rate_2035_A": 8.0618131989172,
+    "hiv_diagnoses_2035_A": 225.5528215188105,
+    "delay_extra_onsets": 3157.396894043553,
+    "tb_rate_2035_B": 8.926312797945343
+  },
+  "seed": 271127,
+  "draws_per_batch": 512,
+  "independent_lhs_batches": 4,
+  "derived_seeds": [
+    3850002252,
+    1905518370,
+    4175210215,
+    3713764184,
+    140940379
+  ],
+  "steps_per_year": 24,
+  "max_abs_input_rank_correlation": 0.03727267686445757,
+  "prcc": "Spearman partial correlations, controlling for ranks of the other four inputs. Per-batch extrema are simulation repeatability diagnostics.",
+  "monotonicity": "21-point input sweeps with the other inputs fixed at the fitted point and eight independent Latin-hypercube anchors. Reversal if drawup and drawdown both exceed 5% of the within-sweep range; flat below an absolute or relative tolerance of 1e-8. A warning marks a reversal or a direction change across anchors.",
+  "interpretation": "Independent input ranges are sensitivity assumptions, not the sampling distribution or joint confidence region of the fitted parameters. Dispersion parameters affect observation variability only."
+}

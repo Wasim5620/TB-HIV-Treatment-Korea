@@ -1,0 +1,3 @@
+reference,method,weight,historical_pathway,first_date,last_date,observed,projected,conditional_count_interval_lower95,conditional_count_interval_upper95,fitted_after_including_interval,annual_only_HIV_2030,annual_only_HIV_2035,with_interim_HIV_2030,with_interim_HIV_2035
+HIV-negative,NB,unit,A,2026-01-04,2026-11-21,612,519.999361118586,461,581,551.7933806953168,397.59851638229094,225.60315847144545,443.0638398600557,267.7747126424472
+within-HIV,NB,unit,A,2026-01-04,2026-11-21,612,519.9717182492734,461,581,551.7914312016946,397.5500145549261,225.5528215188105,443.04994733462706,267.7532103130811
