@@ -1,4 +1,4 @@
-# HIV-TB Fractional Minimal Methods
+# HIV-TB  Methods
 
 Minimal reproducibility package containing only:
 
