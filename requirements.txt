@@ -1,0 +1,9 @@
+# Numerical and graphics environment used for the paper (Python 3.14.3)
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+numba==0.68.1
+matplotlib==3.11.2
+# Notebook interface and kernel
+jupyterlab==4.6.1
+ipykernel==7.3.0
