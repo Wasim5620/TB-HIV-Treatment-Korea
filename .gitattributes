@@ -1,0 +1,2 @@
+# Preserve the exact file bytes used in SHA256.txt across platforms.
+* -text

@@ -1,0 +1,61 @@
+fit,quantity,period,model,comparator,unit,comparison_type,source,qualification
+R9,Deaths among people with diagnosed HIV,2020-25,890.5546607386589,772.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+R9,Deaths among people with diagnosed HIV,2021-25,717.4052149228391,659.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+R9,Deaths among people with diagnosed HIV,2011-2015,768.2067258917286,765.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R9,Deaths among people with diagnosed HIV,2016-2020,714.5162709084403,715.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R9,Deaths among people with diagnosed HIV,2021-2025,660.4848711219064,659.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R9,Living diagnosed HIV,end 2025,17550.516302404267,17557.0,people,calibration overlap,HIV,Also enters person-time for mortality inputs.
+R9,Living diagnosed HIV,end 2025,17501.143655630523,17557.0,people,one-year forecast,HIV,Trained to end 2024.
+R9,ART among diagnosed,2021,98.85321880005309,95.5,percent,different definitions,ART,Point occupancy versus at least one prescription in an administrative window.
+R9,TB cases with HIV,2011-22,812.0188012994381,931.0,events or people,context only,COHORT,First onsets versus registrations. Initial overlap informed by same source.
+R9,TB treatment starts with HIV,2011-22,854.2285103144329,931.0,events or people,context only,COHORT,Repeat treatment courses allowed. Denominators differ.
+R9,Share of TB with HIV,2011-22,0.2456456047137817,0.2490556750452099,percent,context only,COHORT,New onsets versus all linked registrations.
+R9,Death during TB care,2021,5.824574983295203,15.3,percent,different definitions,MORT,All model exits versus drug-susceptible treatment cohorts. Non-HIV exit share fixed at 5.8%.
+R9,Treated TB,start 2011,17947.61943874059,17947.61943874059,people,assumed input,FLOW,Annual notifications times assumed mean treatment duration.
+R9,Untreated TB,start 2011,3619.014854535452,3095.8951865257336,people,scale check,FLOW,Proxy assumes steady entry and a common wait. Pre-recognition period included where relevant.
+R10,Deaths among people with diagnosed HIV,2020-25,892.3087011076018,772.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+R10,Deaths among people with diagnosed HIV,2021-25,718.7632648890536,659.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+R10,Deaths among people with diagnosed HIV,2011-2015,768.0152396174395,765.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R10,Deaths among people with diagnosed HIV,2016-2020,714.5564748889562,715.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R10,Deaths among people with diagnosed HIV,2021-2025,660.6165773118939,659.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R10,Living diagnosed HIV,end 2025,17552.24680312064,17557.0,people,calibration overlap,HIV,Also enters person-time for mortality inputs.
+R10,Living diagnosed HIV,end 2025,17500.3077599694,17557.0,people,one-year forecast,HIV,Trained to end 2024.
+R10,ART among diagnosed,2021,98.852704737679,95.5,percent,different definitions,ART,Point occupancy versus at least one prescription in an administrative window.
+R10,TB cases with HIV,2011-22,750.2627380392198,931.0,events or people,context only,COHORT,First onsets versus registrations. Initial overlap informed by same source.
+R10,TB treatment starts with HIV,2011-22,790.2308795397865,931.0,events or people,context only,COHORT,Repeat treatment courses allowed. Denominators differ.
+R10,Share of TB with HIV,2011-22,0.2270828088319833,0.2490556750452099,percent,context only,COHORT,New onsets versus all linked registrations.
+R10,Death during TB care,2021,5.822949177082043,15.3,percent,different definitions,MORT,All model exits versus drug-susceptible treatment cohorts. Non-HIV exit share fixed at 5.8%.
+R10,Treated TB,start 2011,17947.61943874059,17947.61943874059,people,assumed input,FLOW,Annual notifications times assumed mean treatment duration.
+R10,Untreated TB,start 2011,98.75901618904004,3095.8951865257336,people,scale check,FLOW,Proxy assumes steady entry and a common wait. Pre-recognition period included where relevant.
+R10,Recent plus latent TB,2016,30.26263752573424,33.2,percent,different definitions,TST,Mean of adjacent stocks divided by mean population versus positive skin tests. Starting infection fraction is assumed.
+R11,Deaths among people with diagnosed HIV,2020-25,891.7936386519615,772.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+R11,Deaths among people with diagnosed HIV,2021-25,718.3274233076719,659.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+R11,Deaths among people with diagnosed HIV,2011-2015,768.0427017670888,765.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R11,Deaths among people with diagnosed HIV,2016-2020,714.5730216776714,715.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R11,Deaths among people with diagnosed HIV,2021-2025,660.5909287921781,659.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+R11,Living diagnosed HIV,end 2025,17552.010619908902,17557.0,people,calibration overlap,HIV,Also enters person-time for mortality inputs.
+R11,Living diagnosed HIV,end 2025,17500.814267227128,17557.0,people,one-year forecast,HIV,Trained to end 2024.
+R11,ART among diagnosed,2021,98.8529978903774,95.5,percent,different definitions,ART,Point occupancy versus at least one prescription in an administrative window.
+R11,TB cases with HIV,2011-22,749.9303808542467,931.0,events or people,context only,COHORT,First onsets versus registrations. Initial overlap informed by same source.
+R11,TB treatment starts with HIV,2011-22,789.9190809222241,931.0,events or people,context only,COHORT,Repeat treatment courses allowed. Denominators differ.
+R11,Share of TB with HIV,2011-22,0.226969051327423,0.2490556750452099,percent,context only,COHORT,New onsets versus all linked registrations.
+R11,Death during TB care,2021,5.822844652991332,15.3,percent,different definitions,MORT,All model exits versus drug-susceptible treatment cohorts. Non-HIV exit share fixed at 5.8%.
+R11,Treated TB,start 2011,17947.61943874059,17947.61943874059,people,assumed input,FLOW,Annual notifications times assumed mean treatment duration.
+R11,Untreated TB,start 2011,2845.128416862353,3095.8951865257336,people,scale check,FLOW,Proxy assumes steady entry and a common wait. Pre-recognition period included where relevant.
+R11,Recent plus latent TB,2016,30.33969831921982,33.2,percent,different definitions,TST,Mean of adjacent stocks divided by mean population versus positive skin tests. Starting infection fraction is assumed.
+C11,Deaths among people with diagnosed HIV,2020-25,895.4554167355831,772.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+C11,Deaths among people with diagnosed HIV,2021-25,721.2707442519644,659.0,people,one-year forecasts,HIV,Sum of annual one-step projections. The training windows overlap.
+C11,Deaths among people with diagnosed HIV,2011-2015,768.0066560279782,765.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+C11,Deaths among people with diagnosed HIV,2016-2020,714.7082588973233,715.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+C11,Deaths among people with diagnosed HIV,2021-2025,660.6180445772823,659.0,people,calibration,HIV,Deaths and diagnosed person-time inform the era-specific hazard.
+C11,Living diagnosed HIV,end 2025,17551.92534336682,17557.0,people,calibration overlap,HIV,Also enters person-time for mortality inputs.
+C11,Living diagnosed HIV,end 2025,17501.364453513364,17557.0,people,one-year forecast,HIV,Trained to end 2024.
+C11,ART among diagnosed,2021,94.41241914147142,95.5,percent,different definitions,ART,Point occupancy versus at least one prescription in an administrative window.
+C11,TB cases with HIV,2011-22,570.0787337160258,931.0,events or people,context only,COHORT,First onsets versus registrations. Initial overlap informed by same source.
+C11,TB treatment starts with HIV,2011-22,606.9695592406889,931.0,events or people,context only,COHORT,Repeat treatment courses allowed. Denominators differ.
+C11,Share of TB with HIV,2011-22,0.1726038186036078,0.2490556750452099,percent,context only,COHORT,New onsets versus all linked registrations.
+C11,Death during TB care,2021,5.8171288095850935,15.3,percent,different definitions,MORT,All model exits versus drug-susceptible treatment cohorts. Non-HIV exit share fixed at 5.8%.
+C11,Treated TB,start 2011,17947.61943874059,17947.61943874059,people,assumed input,FLOW,Annual notifications times assumed mean treatment duration.
+C11,Untreated TB,start 2011,4680.973634043909,6022.137486320396,people,scale check,FLOW,Proxy assumes steady entry and a common wait. Pre-recognition period included where relevant.
+C11,Recent plus latent TB,2016,30.677611559804014,33.2,percent,different definitions,TST,Mean of adjacent stocks divided by mean population versus positive skin tests. Starting infection fraction is assumed.
+C11,Advanced at diagnosis,2025,50.274096986858666,37.9245283018868,percent,different definitions,HIV,Descriptive stage flag versus recorded CD4 under 200 among tested diagnoses. 530 of 659 had results.

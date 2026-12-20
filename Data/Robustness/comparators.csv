@@ -1,0 +1,13 @@
+group,metric,year,value,unit,source,qualification
+TB,screen_negative_people,2017-2020,961206,people,https://doi.org/10.56786/PHWR.2024.17.31.2,IGRA-negative participants
+TB,screen_negative_exposure,2017-2021,3208034.8,person-years,https://doi.org/10.56786/PHWR.2024.17.31.2,Through April 2021
+TB,screen_negative_events,2017-2021,314,events,https://doi.org/10.56786/PHWR.2024.17.31.2,First 30 days excluded from study
+TB,screen_positive_people,2017-2020,95630,people,https://doi.org/10.56786/PHWR.2024.17.31.2,IGRA-positive untreated participants
+TB,screen_positive_exposure,2017-2021,328648.7,person-years,https://doi.org/10.56786/PHWR.2024.17.31.2,Through April 2021
+TB,screen_positive_events,2017-2021,399,events,https://doi.org/10.56786/PHWR.2024.17.31.2,First 30 days excluded from study
+TB,infected_survey,2016,33.2,percent,https://www.kjim.org/journal/view.php?doi=10.3904/kjim.2020.029,TST survey sample
+TB,youth_infection_proxy,2017-2018,119.82,per 100000,https://doi.org/10.3389/fpubh.2022.1066269,Age-averaged risk inferred from prevalence
+TB,registered_with_HIV,2011-2022,931,people,https://pubmed.ncbi.nlm.nih.gov/42538626/,TB registry
+TB,registered_total,2011-2022,373812,people,https://pubmed.ncbi.nlm.nih.gov/42538626/,TB registry
+HIV,ART_receipt,2021,95.5,percent,https://www.kdca.go.kr/eng/4459/subview.do,At least one prescription in reporting window
+HIV,advanced_among_recorded,2025,37.9,percent,https://doi.org/10.3947/ic.2026.0107,Advanced at diagnosis in group with CD4 records

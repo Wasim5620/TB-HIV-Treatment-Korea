@@ -1,0 +1,32 @@
+{
+  "population": 50515666.0,
+  "initial_diagnosed": 6235.0,
+  "joint": 60.0,
+  "treated_annual": 35627.0,
+  "active_override": 0.0,
+  "resolved": 1600000.0,
+  "baseline_art": 0.722,
+  "advanced_fraction": 0.0,
+  "risk": 12.0,
+  "art_hr": 0.35,
+  "advanced_rr": 1.0,
+  "diagnosis_years": 6.96,
+  "advance": 0.1111111111111111,
+  "mortality_u": 0.01712870027134981,
+  "mortality_d": [
+    0.01714048781543099,
+    0.010668884465514008,
+    0.007810859622505808
+  ],
+  "pressure_art": 0.0,
+  "interruption": 0.0,
+  "tb_median": 22.0,
+  "tb_days": 184.0,
+  "death_tb": 0.058,
+  "death_joint": 0.15,
+  "fail_tb": 0.004119464469618949,
+  "fail_joint": 0.04,
+  "joint_link_days": -1.0,
+  "delay_art": 22.0,
+  "delayed": false
+}

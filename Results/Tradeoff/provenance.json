@@ -1,0 +1,23 @@
+{
+  "source_commit": "07531d2b10f3791e016393b8f181d5c815186839",
+  "sha256": {
+    "Functions/Model11/study.py": "7ccdb1a276f9113dd9967d5da6fc6a4059a1e629b1f2a59b53a2d2ecc57c8687",
+    "Functions/Model11/model.py": "e17868eb6c858a42cf9500bb6b8313a98f7ea59b43991891abfe8b3b3ede3bdd",
+    "Functions/Model11/calibration.py": "53aaf916a8b109fa7c20d22343ebb4e8e629eead1484554be9b2644d09663578",
+    "Data/Model11/observations.csv": "18dc0240f45033e49e0fd1c7c98415ef930a500d9628612ca1d4773375dff568",
+    "Data/Robustness/comparators.csv": "1714f9dda6f1999cc5cf4d41a7a770404980afda379053c96354e384e5d1dd88",
+    "Results/Model11/assumptions.csv": "c2a9737e0e2c68de5d8cf6d4e66cd52f3cdd4a0bc8c59a2fbd13a2572e50e0d6",
+    "Results/Assessment/screening_check.csv": "e100c7c3c4903973256e1b3262c8e7b33b7bf460e3b37ef9a25d7f79df5875ec"
+  },
+  "versions": {
+    "python": "3.14.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "numba": "0.68.1"
+  },
+  "target_rates_per_100000": [
+    9.787923746961848,
+    121.4062310302764
+  ]
+}

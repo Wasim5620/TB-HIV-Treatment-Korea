@@ -1,0 +1,8 @@
+stratum,participants,events
+negative,724480,209
+positive_Q1,18216,28
+positive_Q2,18816,56
+positive_Q3,18510,67
+positive_Q4,18540,117
+positive_gt10,11732,93
+military_subset_positive_only,5441,54
