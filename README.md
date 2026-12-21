@@ -2,7 +2,7 @@
 
 [Open the figure notebook](Manuscript_figures.ipynb) · [View the figures](Figures/) · [Browse the saved tables](Results/) · [Check the aggregate inputs](Data/)
 
-This archive reproduces the article and supplementary figures from the saved analyses. All plotting code is in the notebook. Running it requires no model fitting, simulation, individual patient records or downloads of study data.
+This archive reproduces the article and supplementary figures from the saved analyses. All plotting code is in the notebook.
 
 ## Run the notebook
 
@@ -15,7 +15,7 @@ python -m jupyter lab Manuscript_figures.ipynb
 
 Choose the environment’s Python kernel and **Restart Kernel and Run All Cells**. The precomputed outputs let you preview the figures before running the notebook. The tested environment used Python 3.14.3. In a working copy, rerunning the notebook replaces the generated files in `Figures/`. Keep `Figures/Figure1.png`, `Figures/Figure1.pdf` and `Figures/Figure1.svg` in place. Figure 1 is supplied as artwork.
 
-The notebook writes 16 numerical figures and draws two supplementary schematics. It checks the schematics against the saved state labels, displays reduced previews and verifies every PNG and PDF. The full-size outputs include vector PDFs and high-resolution PNGs. The three schematics also have editable SVGs.
+The notebook writes 16 numerical figures and draws two supplementary schematics. It checks the schematics against the saved state labels, displays reduced previews, and verifies every PNG and PDF. The full-size outputs include vector PDFs and high-resolution PNGs. The three schematics also have editable SVGs.
 
 ## Which results produce each figure?
 
@@ -37,7 +37,7 @@ The paths below are relative to [Results](Results/).
 
 ## Reading the comparison
 
-The model fits use Korean national observations for 2011–2025. For new tuberculosis (TB) during antiretroviral therapy (ART), A starts TB treatment at the modeled decision point and B adds a waiting time with a 22-day median. The outcome is B minus A in **first TB episodes nationwide during 2026–2035**, including subsequent transmission. Counts are model expectations. They extend beyond the people on ART at disease onset.
+The model fits use Korean national observations for 2011–2025. For new tuberculosis (TB) during antiretroviral therapy (ART), A starts TB treatment at the modeled decision point and B adds a waiting time with a 22-day median. The outcome is B minus A in **first TB episodes nationwide during 2026–2035**, including subsequent transmission. Counts are model expectations. They extend beyond the people on ART at the time of disease onset.
 
 | Model 11 assumptions | Extra episodes | Conditional 95% bootstrap range |
 |---|---:|---:|
@@ -46,14 +46,14 @@ The model fits use Korean national observations for 2011–2025. For new tubercu
 | Revised care, reactivation 0.00175/year | 40.63 | 37.80–43.11 |
 | Revised care, reactivation 0.00240/year | 17.76 | 14.71–20.86 |
 
-Each row uses 300 paired residual block bootstrap refits conditional on that row’s assumptions. The spreads across rows reflect different assumptions. The revised care scenarios include time before recognition, ART interruption and return, and annual mortality during TB treatment. The **combined** case in Figure S13 also changes progression and reactivation assumptions and gives 40.71 extra episodes. It is separate from both revised care rows.
+Each row uses 300 paired residual block bootstrap refits conditional on that row’s assumptions. The spreads across rows reflect different assumptions. The revised care scenarios include time before recognition, ART interruption and return, and annual mortality during TB treatment. The **combined** case in Figure S13 also changes the progression and reactivation assumptions and yields 40.71 additional episodes. It is separate from both revised care rows.
 
 The higher reactivation scenario was explored after examining pooled screening rates. Its initial rate exceeds the nominal national profile range with the starting untreated share fixed. Neither national fit represents age-specific risk. The screening comparison illustrates uncertainty about the national effect size.
 
 ## Additional tables and data sources
 
 - [Assessment](Results/Assessment/) compares model structures. [State checks](Results/State_checks/README.md) describes the parameter and population checks, including the distinction between January snapshots and annual events.
-- [Inference](Results/Inference/) contains the five-parameter fit, reactivation scan, conditional profiles, bootstrap refits and screening comparisons. [Care](Results/Care/) includes separate [bootstrap](Results/Care/Bootstrap/) and [profile](Results/Care/Profiles/) results. The labels `care_175` and `care_240` refer to initial reactivation rates of 0.00175 and 0.00240 per year.
+- [Inference](Results/Inference/) contains the five-parameter fit, reactivation scan, conditional profiles, bootstrap refits, and screening comparisons. [Care](Results/Care/) includes separate [bootstrap](Results/Care/Bootstrap/) and [profile](Results/Care/Profiles/) results. The labels `care_175` and `care_240` refer to initial reactivation rates of 0.00175 and 0.00240 per year.
 - [Screening_diagnostic](Results/Screening_diagnostic/) contains six exploratory fits and rolling forecasts. [Tradeoff](Results/Tradeoff/) compares fits and forecast selection. Its provenance file records hashes of earlier analysis files. Those paths are historical metadata and are never accessed by the notebook.
 - [National inputs](Data/Model11/) include [TB notifications](https://www.kdca.go.kr/bbs/eng/193/227778/download.do), [HIV surveillance](https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20260630103804262&q_bbsSn=1010&q_clsfNo=1) and [KOSIS](https://kosis.kr) population table DT_1B040A3. The study uses common national series across models. [Comparator values](Data/Robustness/comparators.csv) give units and sources.
 - [Screening inputs](Data/Screening/) contain aggregate counts from [Kim et al., 2024](https://doi.org/10.56786/PHWR.2024.17.31.2) and its [supplement](https://pdf.medrang.co.kr/PHWR/2024/017/phwr-17-31-1314-supple.pdf). The annual.csv file in that folder contains model-derived inputs to the cohort comparisons. [Pooled screening rates](Data/Screening_diagnostic/observed.csv) use person-years. Figure S15 displays cumulative risks per 100,000 participants.
